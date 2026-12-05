@@ -406,3 +406,17 @@ kbd { background: var(--surface-2); border: 1px solid var(--line); border-bottom
 .blank-in.r2 { color: var(--blue); font-weight: 700; border-bottom-color: var(--blue); }
 .blank-in.g1 { background: transparent; border-bottom-color: var(--good); color: var(--text); }
 .blank-in.g2 { background: transparent; border-bottom-color: var(--blue); color: var(--blue); font-weight: 700; }
+
+/* 검색 */
+.search-box input {
+  width: 100%; font-size: 1.1rem; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--text); outline: none;
+}
+.search-box input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.search-recent { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.search-item { cursor: pointer; }
+.search-item.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.search-item .expr-head a.chip { text-decoration: none; }
+.sim-list { display: grid; gap: 6px; }
+.sim { text-align: left; border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px; padding: 8px 12px; cursor: pointer; color: var(--text); }
+.sim:hover { border-color: var(--accent); }

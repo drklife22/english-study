@@ -7,6 +7,7 @@ import { setSpeechSettings, speak, stopListening, listen, canListen } from './sp
 import { usesExpr } from './match.js';
 import * as Sync from './sync.js';
 import { viewDictationList, viewDictation, tokenCardHtml, bindTokenCard } from './dictation.js';
+import { viewSearch } from './search.js';
 
 const app = document.getElementById('app');
 let cleanup = () => {};
@@ -596,7 +597,7 @@ function route() {
   stopListening();
   if (window.speechSynthesis) speechSynthesis.cancel();
   const [, page = '', arg] = location.hash.split('/');
-  const tab = { '': 'home', weeks: 'weeks', week: 'weeks', practice: 'practice', play: 'practice', review: 'home', paragraph: 'paragraph', me: 'me', dictation: 'practice' }[page] || 'home';
+  const tab = { '': 'home', weeks: 'weeks', week: 'weeks', practice: 'practice', play: 'practice', review: 'home', paragraph: 'paragraph', me: 'me', dictation: 'practice', search: 'none' }[page] || 'home';
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
   window.scrollTo(0, 0);
   switch (page) {
@@ -607,6 +608,7 @@ function route() {
     case 'review': return viewReview();
     case 'paragraph': return viewParagraph();
     case 'me': return viewMe();
+    case 'search': return viewSearch(app, arg ? decodeURIComponent(arg) : '');
     case 'dictation':
       if (arg) { cleanup = viewDictation(app, arg); return; }
       return viewDictationList(app);
