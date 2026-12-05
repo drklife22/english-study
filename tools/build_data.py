@@ -70,8 +70,11 @@ def parse(path: Path):
                 continue
             en, ko = line[2:].split(" = ", 1)
             en, ko = en.strip(), ko.strip()
-            if not re.search(r"\[[^\]]+\]", en):
+            n_br = len(re.findall(r"\[[^\]]+\]", en))
+            if n_br == 0:
                 errors.append(f"{where} 예문에 [표현] 대괄호 표시가 없습니다")
+            elif n_br > 1:
+                errors.append(f"{where} 예문의 [대괄호]는 한 곳만 써 주세요 (빈칸 문제 정답이 하나여야 함)")
             cur["examples"].append({"en": en, "ko": ko})
         elif line.startswith("@role "):
             parts = [p.strip() for p in line[6:].split("|")]

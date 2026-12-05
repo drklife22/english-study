@@ -1,0 +1,120 @@
+week: 12
+date: 2026-12-06
+title: 큰 변화의 "어수선한 중간" — Mary Martin TED
+subtitle: How to Get Past the "Messy Middle" of a Big Change
+video: https://youtu.be/P5ZCRBV5z0w
+
+## it was ~ that ~ | ~한 건 바로 ○○였다 (강조 구문) | 강조할 말을 It was와 that 사이에 넣어요. 사람이면 that 대신 who도 OK.
+match: it's the
+- [It was my roommate that] got me into running. = 나를 달리기에 빠지게 한 건 바로 룸메이트였어.
+- [It's the] little things that make a trip special. = 여행을 특별하게 만드는 건 바로 사소한 것들이야.
+- [It was your message that] made my day. = 내 하루를 행복하게 만든 건 바로 네 메시지였어.
+
+## without ~, would have p.p. | ~가 없었다면 ~했을 것이다 | If it hadn't been for ~를 짧게 말하는 가정법. 지금 일이면 would + 동사원형.
+match: would have; wouldn't have; would've; couldn't have; could have
+- Without GPS, I [would have] gotten lost for sure. = 내비가 없었다면 난 분명 길을 잃었을 거야.
+- Without my study group, I [would've] quit English long ago. = 스터디 모임이 없었다면 진작 영어를 그만뒀을 거야.
+- Without your notes, I [couldn't have] passed the test. = 네 노트가 없었다면 시험에 못 붙었을 거야.
+
+## have had all one can take | 더는 못 버틸 만큼 한계에 이르다 | 참을 만큼 참았다는 느낌. I've had all I can take!
+match: had all i can take; had all i could take; had all they could take; all they could take; had all she could take; had all he could take; had all we could take; all i can take; all i could take
+- After three hours in traffic, I'd [had all I could take]. = 세 시간 동안 차가 막히니까 더는 못 참겠더라.
+- She quit because she'd [had all she could take] from her boss. = 그녀는 상사 때문에 한계에 다다라서 그만뒀어.
+- Okay, I've [had all I can take] of this heat! = 아, 이 더위 더는 못 견디겠어!
+
+## take in | (경치·분위기를) 만끽하다, 눈에 담다 / (정보를) 받아들이다 | 천천히 보고 느끼며 흡수하는 이미지.
+match: take in; took in; taking in; takes in; take it all in; taken in
+- We sat on the beach to [take in] the sunset. = 우리는 노을을 만끽하려고 해변에 앉았어.
+- It's a lot of information to [take in] at once. = 한 번에 받아들이기엔 정보가 너무 많아.
+- Slow down and [take it all in]. = 천천히 하나하나 눈에 담아 봐.
+
+## relate to | ~에 공감하다, 남 일 같지 않다 | 맞장구로 I can relate!만 써도 자연스러워요.
+match: relate to; related to; relating to; relates to; can relate; i can relate
+- I [can relate] — I'm also terrible at waking up early. = 완전 공감해. 나도 일찍 일어나는 거 정말 못하거든.
+- A lot of students [relate to] the main character. = 많은 학생들이 주인공에게 공감해.
+- It's hard to [relate to] someone who's never been broke. = 돈에 쪼들려 본 적 없는 사람한테는 공감하기 어려워.
+
+## take up | (취미·운동을) 새로 시작하다 | 2회차 take up(시간을 차지하다)과는 다른 뜻! take up + 취미.
+match: take up; took up; taking up; takes up; taken up
+- I [took up] yoga last spring. = 작년 봄에 요가를 시작했어.
+- I'm thinking of [taking up] the guitar. = 기타를 배워 볼까 생각 중이야.
+- My dad [took up] baking after he retired. = 아빠는 은퇴하시고 나서 베이킹을 시작하셨어.
+
+## out of reach / out of sight | 손이 닿지 않는 / 눈에 보이지 않는 | 목표가 아득할 때 out of reach. 속담 Out of sight, out of mind.
+match: out of reach; out of sight
+- Keep the medicine [out of reach] of children. = 약은 아이들 손이 닿지 않는 곳에 두세요.
+- A trip to Europe feels [out of reach] this year. = 올해 유럽 여행은 너무 먼 얘기 같아.
+- I watched the plane until it was [out of sight]. = 비행기가 안 보일 때까지 바라봤어.
+
+## materialize | (결과·계획이) 실현되다, 눈에 보이게 나타나다 | 기대하던 게 실제로 나타날 때. 안 이뤄지면 never materialized.
+match: materialize; materialized; materializing; materializes
+- The promised bonus never [materialized]. = 약속했던 보너스는 결국 안 나왔어.
+- It took months for the results to [materialize]. = 결과가 눈에 보이기까지 몇 달이 걸렸어.
+- Our travel plans finally [materialized] this summer. = 여행 계획이 이번 여름에 드디어 실현됐어.
+
+## seasoned | 노련한, 경험 많은 | 양념이 밴 것처럼 경험이 배어 있는 사람. a seasoned traveler / teacher.
+- She's a [seasoned] traveler; she packs in ten minutes. = 그녀는 노련한 여행자라 10분 만에 짐을 싸.
+- Even [seasoned] actors get nervous on opening night. = 노련한 배우들도 첫 공연 날엔 긴장해.
+- We need someone more [seasoned] for this project. = 이 프로젝트엔 좀 더 경험 많은 사람이 필요해.
+
+## call off | (계획·행사를) 취소하다, 중단하다 | cancel보다 일상적인 말투. call it off로도 자주.
+match: call off; called off; calling off; calls off; call it off; called it off
+- The picnic was [called off] because of the rain. = 비 때문에 소풍이 취소됐어.
+- They [called off] the wedding at the last minute. = 그들은 막판에 결혼식을 취소했어.
+- Should we [call it off] or wait an hour? = 취소할까, 아니면 한 시간 기다려 볼까?
+
+## on the right track | 제대로 가고 있는, 올바른 방향인 | 반대는 off track / on the wrong track.
+match: on the right track; on track
+- Don't worry, you're [on the right track]. = 걱정 마, 너 잘하고 있어.
+- Your answer is [on the right track], but it's not complete. = 네 답은 방향은 맞는데 아직 완성은 아니야.
+- After a rough start, the project is back [on track]. = 출발은 삐걱댔지만 프로젝트가 다시 제자리를 찾았어.
+
+## weather | (어려움을) 견뎌 내다, 무사히 넘기다 | 명사 '날씨'가 동사로! weather the storm = 고비를 넘기다.
+match: weather the storm; weathered the storm; weathered; weathering; weather
+- Our little café [weathered] the pandemic. = 우리 작은 카페는 팬데믹을 견뎌 냈어.
+- Good friends help you [weather the storm]. = 좋은 친구들이 힘든 시기를 넘기게 도와줘.
+- We've [weathered] worse than this. = 우리 이것보다 더 힘든 일도 견뎠잖아.
+
+## show promise | 가능성을 보이다, 장래성이 있다 | show great promise처럼 great를 넣어 강조해요.
+match: show promise; shows promise; showed promise; showing promise; show great promise; shows great promise; showed great promise
+- The new intern [shows great promise]. = 새 인턴은 장래성이 아주 뛰어나.
+- Her first short film [showed promise]. = 그녀의 첫 단편 영화는 가능성을 보여 줬어.
+- This idea [shows promise], so let's test it. = 이 아이디어 가능성 있어 보이니까 시험해 보자.
+
+## shave off | (시간·비용을) 조금씩 줄이다, 깎다 | 면도하듯 조금씩 깎아 내는 이미지. shave A off B.
+match: shave off; shaved off; shaving off; shaves off; shave; shaved
+- Taking the stairs [shaves two minutes off] my commute. = 계단으로 가면 출근 시간이 2분 줄어.
+- I [shaved ten seconds off] my best time. = 내 최고 기록을 10초 단축했어.
+- Can you [shave a little off] the price? = 가격을 조금만 깎아 줄 수 있어요?
+
+## get ahead of | (문제가 커지기 전에) 미리 대비하다, 앞서 나가다 | get ahead of the problem = 문제를 선제 대응하다.
+match: get ahead of; got ahead of; getting ahead of; gets ahead of
+- Let's [get ahead of] the holiday rush and order now. = 연말 대란 전에 미리 지금 주문하자.
+- I'm trying to [get ahead of] my allergies this spring. = 올봄엔 알레르기에 미리 대비하려고 해.
+- Don't [get ahead of] yourself — we haven't won yet. = 김칫국 마시지 마, 아직 안 이겼어.
+
+## stick | (변화·습관이) 자리 잡다, 오래가다 | make it stick = 오래가게 만들다. 습관 이야기에 딱.
+match: stick; sticks; stuck; make it stick
+- New habits take time to [stick]. = 새 습관이 자리 잡는 데는 시간이 걸려.
+- The nickname "Captain" really [stuck]. = '캡틴'이라는 별명이 정말 굳어 버렸어.
+- Write it down so the idea [sticks]. = 그 생각이 오래가도록 적어 둬.
+
+## come to the realization that | ~라는 사실을 깨닫게 되다 | realize보다 '시간이 흐르며 서서히 깨달음에 이르는' 느낌.
+match: came to the realization; come to the realization; coming to the realization; comes to the realization
+- I [came to the realization] that I needed more rest. = 나한테 휴식이 더 필요하다는 걸 깨닫게 됐어.
+- She [came to the realization] that money wasn't everything. = 그녀는 돈이 전부가 아니라는 걸 깨달았어.
+- At some point, you [come to the realization] that nobody is perfect. = 언젠가는 완벽한 사람은 없다는 걸 깨닫게 돼.
+
+## build bridges / bring people along | 사람들 사이를 잇다, 관계를 회복하다 / 사람들을 설득해 함께 가다 | 리더십 이야기에서 자주 나와요.
+match: build bridges; building bridges; built bridges; builds bridges; bring people along; bringing people along; brought people along; bring them along; bring everyone along
+- She's great at [building bridges] between teams. = 그녀는 팀들 사이를 잇는 데 정말 능숙해.
+- After the argument, I tried to [build bridges] with my brother. = 말다툼 후에 동생과 관계를 회복하려고 노력했어.
+- A good leader knows how to [bring people along]. = 좋은 리더는 사람들을 설득해 함께 가는 법을 알아.
+
+@role 친구가 요즘 새로 시작한 게 있냐고 물어봐요. | Have you started anything new lately? | take up; stick; on the right track | I took up running last month! It's hard to make it stick, but I think I'm on the right track.
+@role 동료가 팀 프로젝트가 너무 힘들어서 지쳤다고 해요. | Honestly, I've had enough. This project is never-ending. | relate to; weather; it was ~ that ~ | I can totally relate. But we've weathered worse. It was your idea that saved us last time, remember?
+@role 친구가 주말 캠핑이 어떻게 됐냐고 물어봐요. 비 때문에 취소됐어요. | How was the camping trip this weekend? | call off; without ~, would have p.p. | We had to call it off because of the storm. Without the forecast, we would have been stuck in the rain!
+@role 후배가 목표가 너무 멀게 느껴진다며 고민을 털어놔요. | I feel like my goal is impossible. I'm not getting anywhere. | out of reach / out of sight; show promise; come to the realization that | It feels out of reach now, but your work shows promise. I came to the realization that the messy middle is normal.
+
+@para 요즘 내가 겪는 "어수선한 중간" | take up; out of reach / out of sight; on the right track; stick | This fall I took up the piano. Some days, playing a full song feels completely out of reach. But my teacher says I'm on the right track, and I'm starting to feel the habit stick.
+@para 고마운 사람 이야기 | it was ~ that ~; without ~, would have p.p.; build bridges / bring people along; weather | It was my team leader that kept our team together this year. She's great at building bridges between people. Without her, I would have quit. Thanks to her, we weathered a really tough year.

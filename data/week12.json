@@ -1,0 +1,570 @@
+{
+ "week": 12,
+ "date": "2026-12-06",
+ "title": "큰 변화의 \"어수선한 중간\" — Mary Martin TED",
+ "subtitle": "How to Get Past the \"Messy Middle\" of a Big Change",
+ "video": "https://youtu.be/P5ZCRBV5z0w",
+ "expressions": [
+  {
+   "en": "it was ~ that ~",
+   "ko": "~한 건 바로 ○○였다 (강조 구문)",
+   "note": "강조할 말을 It was와 that 사이에 넣어요. 사람이면 that 대신 who도 OK.",
+   "match": [
+    "it's the"
+   ],
+   "examples": [
+    {
+     "en": "[It was my roommate that] got me into running.",
+     "ko": "나를 달리기에 빠지게 한 건 바로 룸메이트였어."
+    },
+    {
+     "en": "[It's the] little things that make a trip special.",
+     "ko": "여행을 특별하게 만드는 건 바로 사소한 것들이야."
+    },
+    {
+     "en": "[It was your message that] made my day.",
+     "ko": "내 하루를 행복하게 만든 건 바로 네 메시지였어."
+    }
+   ],
+   "id": "w12-it-was-that",
+   "week": 12
+  },
+  {
+   "en": "without ~, would have p.p.",
+   "ko": "~가 없었다면 ~했을 것이다",
+   "note": "If it hadn't been for ~를 짧게 말하는 가정법. 지금 일이면 would + 동사원형.",
+   "match": [
+    "would have",
+    "wouldn't have",
+    "would've",
+    "couldn't have",
+    "could have"
+   ],
+   "examples": [
+    {
+     "en": "Without GPS, I [would have] gotten lost for sure.",
+     "ko": "내비가 없었다면 난 분명 길을 잃었을 거야."
+    },
+    {
+     "en": "Without my study group, I [would've] quit English long ago.",
+     "ko": "스터디 모임이 없었다면 진작 영어를 그만뒀을 거야."
+    },
+    {
+     "en": "Without your notes, I [couldn't have] passed the test.",
+     "ko": "네 노트가 없었다면 시험에 못 붙었을 거야."
+    }
+   ],
+   "id": "w12-without-would-have-p-p",
+   "week": 12
+  },
+  {
+   "en": "have had all one can take",
+   "ko": "더는 못 버틸 만큼 한계에 이르다",
+   "note": "참을 만큼 참았다는 느낌. I've had all I can take!",
+   "match": [
+    "had all i can take",
+    "had all i could take",
+    "had all they could take",
+    "all they could take",
+    "had all she could take",
+    "had all he could take",
+    "had all we could take",
+    "all i can take",
+    "all i could take"
+   ],
+   "examples": [
+    {
+     "en": "After three hours in traffic, I'd [had all I could take].",
+     "ko": "세 시간 동안 차가 막히니까 더는 못 참겠더라."
+    },
+    {
+     "en": "She quit because she'd [had all she could take] from her boss.",
+     "ko": "그녀는 상사 때문에 한계에 다다라서 그만뒀어."
+    },
+    {
+     "en": "Okay, I've [had all I can take] of this heat!",
+     "ko": "아, 이 더위 더는 못 견디겠어!"
+    }
+   ],
+   "id": "w12-have-had-all-one-can-take",
+   "week": 12
+  },
+  {
+   "en": "take in",
+   "ko": "(경치·분위기를) 만끽하다, 눈에 담다 / (정보를) 받아들이다",
+   "note": "천천히 보고 느끼며 흡수하는 이미지.",
+   "match": [
+    "take in",
+    "took in",
+    "taking in",
+    "takes in",
+    "take it all in",
+    "taken in"
+   ],
+   "examples": [
+    {
+     "en": "We sat on the beach to [take in] the sunset.",
+     "ko": "우리는 노을을 만끽하려고 해변에 앉았어."
+    },
+    {
+     "en": "It's a lot of information to [take in] at once.",
+     "ko": "한 번에 받아들이기엔 정보가 너무 많아."
+    },
+    {
+     "en": "Slow down and [take it all in].",
+     "ko": "천천히 하나하나 눈에 담아 봐."
+    }
+   ],
+   "id": "w12-take-in",
+   "week": 12
+  },
+  {
+   "en": "relate to",
+   "ko": "~에 공감하다, 남 일 같지 않다",
+   "note": "맞장구로 I can relate!만 써도 자연스러워요.",
+   "match": [
+    "relate to",
+    "related to",
+    "relating to",
+    "relates to",
+    "can relate",
+    "i can relate"
+   ],
+   "examples": [
+    {
+     "en": "I [can relate] — I'm also terrible at waking up early.",
+     "ko": "완전 공감해. 나도 일찍 일어나는 거 정말 못하거든."
+    },
+    {
+     "en": "A lot of students [relate to] the main character.",
+     "ko": "많은 학생들이 주인공에게 공감해."
+    },
+    {
+     "en": "It's hard to [relate to] someone who's never been broke.",
+     "ko": "돈에 쪼들려 본 적 없는 사람한테는 공감하기 어려워."
+    }
+   ],
+   "id": "w12-relate-to",
+   "week": 12
+  },
+  {
+   "en": "take up",
+   "ko": "(취미·운동을) 새로 시작하다",
+   "note": "2회차 take up(시간을 차지하다)과는 다른 뜻! take up + 취미.",
+   "match": [
+    "take up",
+    "took up",
+    "taking up",
+    "takes up",
+    "taken up"
+   ],
+   "examples": [
+    {
+     "en": "I [took up] yoga last spring.",
+     "ko": "작년 봄에 요가를 시작했어."
+    },
+    {
+     "en": "I'm thinking of [taking up] the guitar.",
+     "ko": "기타를 배워 볼까 생각 중이야."
+    },
+    {
+     "en": "My dad [took up] baking after he retired.",
+     "ko": "아빠는 은퇴하시고 나서 베이킹을 시작하셨어."
+    }
+   ],
+   "id": "w12-take-up",
+   "week": 12
+  },
+  {
+   "en": "out of reach / out of sight",
+   "ko": "손이 닿지 않는 / 눈에 보이지 않는",
+   "note": "목표가 아득할 때 out of reach. 속담 Out of sight, out of mind.",
+   "match": [
+    "out of reach",
+    "out of sight"
+   ],
+   "examples": [
+    {
+     "en": "Keep the medicine [out of reach] of children.",
+     "ko": "약은 아이들 손이 닿지 않는 곳에 두세요."
+    },
+    {
+     "en": "A trip to Europe feels [out of reach] this year.",
+     "ko": "올해 유럽 여행은 너무 먼 얘기 같아."
+    },
+    {
+     "en": "I watched the plane until it was [out of sight].",
+     "ko": "비행기가 안 보일 때까지 바라봤어."
+    }
+   ],
+   "id": "w12-out-of-reach-out-of-sight",
+   "week": 12
+  },
+  {
+   "en": "materialize",
+   "ko": "(결과·계획이) 실현되다, 눈에 보이게 나타나다",
+   "note": "기대하던 게 실제로 나타날 때. 안 이뤄지면 never materialized.",
+   "match": [
+    "materialize",
+    "materialized",
+    "materializing",
+    "materializes"
+   ],
+   "examples": [
+    {
+     "en": "The promised bonus never [materialized].",
+     "ko": "약속했던 보너스는 결국 안 나왔어."
+    },
+    {
+     "en": "It took months for the results to [materialize].",
+     "ko": "결과가 눈에 보이기까지 몇 달이 걸렸어."
+    },
+    {
+     "en": "Our travel plans finally [materialized] this summer.",
+     "ko": "여행 계획이 이번 여름에 드디어 실현됐어."
+    }
+   ],
+   "id": "w12-materialize",
+   "week": 12
+  },
+  {
+   "en": "seasoned",
+   "ko": "노련한, 경험 많은",
+   "note": "양념이 밴 것처럼 경험이 배어 있는 사람. a seasoned traveler / teacher.",
+   "match": [],
+   "examples": [
+    {
+     "en": "She's a [seasoned] traveler; she packs in ten minutes.",
+     "ko": "그녀는 노련한 여행자라 10분 만에 짐을 싸."
+    },
+    {
+     "en": "Even [seasoned] actors get nervous on opening night.",
+     "ko": "노련한 배우들도 첫 공연 날엔 긴장해."
+    },
+    {
+     "en": "We need someone more [seasoned] for this project.",
+     "ko": "이 프로젝트엔 좀 더 경험 많은 사람이 필요해."
+    }
+   ],
+   "id": "w12-seasoned",
+   "week": 12
+  },
+  {
+   "en": "call off",
+   "ko": "(계획·행사를) 취소하다, 중단하다",
+   "note": "cancel보다 일상적인 말투. call it off로도 자주.",
+   "match": [
+    "call off",
+    "called off",
+    "calling off",
+    "calls off",
+    "call it off",
+    "called it off"
+   ],
+   "examples": [
+    {
+     "en": "The picnic was [called off] because of the rain.",
+     "ko": "비 때문에 소풍이 취소됐어."
+    },
+    {
+     "en": "They [called off] the wedding at the last minute.",
+     "ko": "그들은 막판에 결혼식을 취소했어."
+    },
+    {
+     "en": "Should we [call it off] or wait an hour?",
+     "ko": "취소할까, 아니면 한 시간 기다려 볼까?"
+    }
+   ],
+   "id": "w12-call-off",
+   "week": 12
+  },
+  {
+   "en": "on the right track",
+   "ko": "제대로 가고 있는, 올바른 방향인",
+   "note": "반대는 off track / on the wrong track.",
+   "match": [
+    "on the right track",
+    "on track"
+   ],
+   "examples": [
+    {
+     "en": "Don't worry, you're [on the right track].",
+     "ko": "걱정 마, 너 잘하고 있어."
+    },
+    {
+     "en": "Your answer is [on the right track], but it's not complete.",
+     "ko": "네 답은 방향은 맞는데 아직 완성은 아니야."
+    },
+    {
+     "en": "After a rough start, the project is back [on track].",
+     "ko": "출발은 삐걱댔지만 프로젝트가 다시 제자리를 찾았어."
+    }
+   ],
+   "id": "w12-on-the-right-track",
+   "week": 12
+  },
+  {
+   "en": "weather",
+   "ko": "(어려움을) 견뎌 내다, 무사히 넘기다",
+   "note": "명사 '날씨'가 동사로! weather the storm = 고비를 넘기다.",
+   "match": [
+    "weather the storm",
+    "weathered the storm",
+    "weathered",
+    "weathering",
+    "weather"
+   ],
+   "examples": [
+    {
+     "en": "Our little café [weathered] the pandemic.",
+     "ko": "우리 작은 카페는 팬데믹을 견뎌 냈어."
+    },
+    {
+     "en": "Good friends help you [weather the storm].",
+     "ko": "좋은 친구들이 힘든 시기를 넘기게 도와줘."
+    },
+    {
+     "en": "We've [weathered] worse than this.",
+     "ko": "우리 이것보다 더 힘든 일도 견뎠잖아."
+    }
+   ],
+   "id": "w12-weather",
+   "week": 12
+  },
+  {
+   "en": "show promise",
+   "ko": "가능성을 보이다, 장래성이 있다",
+   "note": "show great promise처럼 great를 넣어 강조해요.",
+   "match": [
+    "show promise",
+    "shows promise",
+    "showed promise",
+    "showing promise",
+    "show great promise",
+    "shows great promise",
+    "showed great promise"
+   ],
+   "examples": [
+    {
+     "en": "The new intern [shows great promise].",
+     "ko": "새 인턴은 장래성이 아주 뛰어나."
+    },
+    {
+     "en": "Her first short film [showed promise].",
+     "ko": "그녀의 첫 단편 영화는 가능성을 보여 줬어."
+    },
+    {
+     "en": "This idea [shows promise], so let's test it.",
+     "ko": "이 아이디어 가능성 있어 보이니까 시험해 보자."
+    }
+   ],
+   "id": "w12-show-promise",
+   "week": 12
+  },
+  {
+   "en": "shave off",
+   "ko": "(시간·비용을) 조금씩 줄이다, 깎다",
+   "note": "면도하듯 조금씩 깎아 내는 이미지. shave A off B.",
+   "match": [
+    "shave off",
+    "shaved off",
+    "shaving off",
+    "shaves off",
+    "shave",
+    "shaved"
+   ],
+   "examples": [
+    {
+     "en": "Taking the stairs [shaves two minutes off] my commute.",
+     "ko": "계단으로 가면 출근 시간이 2분 줄어."
+    },
+    {
+     "en": "I [shaved ten seconds off] my best time.",
+     "ko": "내 최고 기록을 10초 단축했어."
+    },
+    {
+     "en": "Can you [shave a little off] the price?",
+     "ko": "가격을 조금만 깎아 줄 수 있어요?"
+    }
+   ],
+   "id": "w12-shave-off",
+   "week": 12
+  },
+  {
+   "en": "get ahead of",
+   "ko": "(문제가 커지기 전에) 미리 대비하다, 앞서 나가다",
+   "note": "get ahead of the problem = 문제를 선제 대응하다.",
+   "match": [
+    "get ahead of",
+    "got ahead of",
+    "getting ahead of",
+    "gets ahead of"
+   ],
+   "examples": [
+    {
+     "en": "Let's [get ahead of] the holiday rush and order now.",
+     "ko": "연말 대란 전에 미리 지금 주문하자."
+    },
+    {
+     "en": "I'm trying to [get ahead of] my allergies this spring.",
+     "ko": "올봄엔 알레르기에 미리 대비하려고 해."
+    },
+    {
+     "en": "Don't [get ahead of] yourself — we haven't won yet.",
+     "ko": "김칫국 마시지 마, 아직 안 이겼어."
+    }
+   ],
+   "id": "w12-get-ahead-of",
+   "week": 12
+  },
+  {
+   "en": "stick",
+   "ko": "(변화·습관이) 자리 잡다, 오래가다",
+   "note": "make it stick = 오래가게 만들다. 습관 이야기에 딱.",
+   "match": [
+    "stick",
+    "sticks",
+    "stuck",
+    "make it stick"
+   ],
+   "examples": [
+    {
+     "en": "New habits take time to [stick].",
+     "ko": "새 습관이 자리 잡는 데는 시간이 걸려."
+    },
+    {
+     "en": "The nickname \"Captain\" really [stuck].",
+     "ko": "'캡틴'이라는 별명이 정말 굳어 버렸어."
+    },
+    {
+     "en": "Write it down so the idea [sticks].",
+     "ko": "그 생각이 오래가도록 적어 둬."
+    }
+   ],
+   "id": "w12-stick",
+   "week": 12
+  },
+  {
+   "en": "come to the realization that",
+   "ko": "~라는 사실을 깨닫게 되다",
+   "note": "realize보다 '시간이 흐르며 서서히 깨달음에 이르는' 느낌.",
+   "match": [
+    "came to the realization",
+    "come to the realization",
+    "coming to the realization",
+    "comes to the realization"
+   ],
+   "examples": [
+    {
+     "en": "I [came to the realization] that I needed more rest.",
+     "ko": "나한테 휴식이 더 필요하다는 걸 깨닫게 됐어."
+    },
+    {
+     "en": "She [came to the realization] that money wasn't everything.",
+     "ko": "그녀는 돈이 전부가 아니라는 걸 깨달았어."
+    },
+    {
+     "en": "At some point, you [come to the realization] that nobody is perfect.",
+     "ko": "언젠가는 완벽한 사람은 없다는 걸 깨닫게 돼."
+    }
+   ],
+   "id": "w12-come-to-the-realization-that",
+   "week": 12
+  },
+  {
+   "en": "build bridges / bring people along",
+   "ko": "사람들 사이를 잇다, 관계를 회복하다 / 사람들을 설득해 함께 가다",
+   "note": "리더십 이야기에서 자주 나와요.",
+   "match": [
+    "build bridges",
+    "building bridges",
+    "built bridges",
+    "builds bridges",
+    "bring people along",
+    "bringing people along",
+    "brought people along",
+    "bring them along",
+    "bring everyone along"
+   ],
+   "examples": [
+    {
+     "en": "She's great at [building bridges] between teams.",
+     "ko": "그녀는 팀들 사이를 잇는 데 정말 능숙해."
+    },
+    {
+     "en": "After the argument, I tried to [build bridges] with my brother.",
+     "ko": "말다툼 후에 동생과 관계를 회복하려고 노력했어."
+    },
+    {
+     "en": "A good leader knows how to [bring people along].",
+     "ko": "좋은 리더는 사람들을 설득해 함께 가는 법을 알아."
+    }
+   ],
+   "id": "w12-build-bridges-bring-people-along",
+   "week": 12
+  }
+ ],
+ "roleplays": [
+  {
+   "situation": "친구가 요즘 새로 시작한 게 있냐고 물어봐요.",
+   "line": "Have you started anything new lately?",
+   "use": [
+    "w12-take-up",
+    "w12-stick",
+    "w12-on-the-right-track"
+   ],
+   "sample": "I took up running last month! It's hard to make it stick, but I think I'm on the right track."
+  },
+  {
+   "situation": "동료가 팀 프로젝트가 너무 힘들어서 지쳤다고 해요.",
+   "line": "Honestly, I've had enough. This project is never-ending.",
+   "use": [
+    "w12-relate-to",
+    "w12-weather",
+    "w12-it-was-that"
+   ],
+   "sample": "I can totally relate. But we've weathered worse. It was your idea that saved us last time, remember?"
+  },
+  {
+   "situation": "친구가 주말 캠핑이 어떻게 됐냐고 물어봐요. 비 때문에 취소됐어요.",
+   "line": "How was the camping trip this weekend?",
+   "use": [
+    "w12-call-off",
+    "w12-without-would-have-p-p"
+   ],
+   "sample": "We had to call it off because of the storm. Without the forecast, we would have been stuck in the rain!"
+  },
+  {
+   "situation": "후배가 목표가 너무 멀게 느껴진다며 고민을 털어놔요.",
+   "line": "I feel like my goal is impossible. I'm not getting anywhere.",
+   "use": [
+    "w12-out-of-reach-out-of-sight",
+    "w12-show-promise",
+    "w12-come-to-the-realization-that"
+   ],
+   "sample": "It feels out of reach now, but your work shows promise. I came to the realization that the messy middle is normal."
+  }
+ ],
+ "paragraphs": [
+  {
+   "topic": "요즘 내가 겪는 \"어수선한 중간\"",
+   "use": [
+    "w12-take-up",
+    "w12-out-of-reach-out-of-sight",
+    "w12-on-the-right-track",
+    "w12-stick"
+   ],
+   "text": "This fall I took up the piano. Some days, playing a full song feels completely out of reach. But my teacher says I'm on the right track, and I'm starting to feel the habit stick."
+  },
+  {
+   "topic": "고마운 사람 이야기",
+   "use": [
+    "w12-it-was-that",
+    "w12-without-would-have-p-p",
+    "w12-build-bridges-bring-people-along",
+    "w12-weather"
+   ],
+   "text": "It was my team leader that kept our team together this year. She's great at building bridges between people. Without her, I would have quit. Thanks to her, we weathered a really tough year."
+  }
+ ]
+}
