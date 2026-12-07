@@ -978,5 +978,85 @@
     "text": "He started working on building bridges, on [bringing people along]."
    }
   }
+ },
+ "13": {
+  "videoId": "i30jVPqQeOM",
+  "scenes": {
+   "w13-sound-the-alarm-about": {
+    "start": 0,
+    "end": 7,
+    "text": "Jacob Coxon has left Anthropic [sounding the alarm] about the dangers of artificial intelligence on his way out the door."
+   },
+   "w13-on-one-s-way-out-the-door": {
+    "start": 0,
+    "end": 7,
+    "text": "Jacob Coxon has left Anthropic sounding the alarm about the dangers of artificial intelligence [on his way out the door]."
+   },
+   "w13-couch-something-in": {
+    "start": 17,
+    "end": 25,
+    "text": "If anything, many executives and senior researchers will [couch their phrasing in] the press to sound sensible."
+   },
+   "w13-of-one-s-own-accord": {
+    "start": 132,
+    "end": 141,
+    "text": "So two months ago, OpenAI agents — AIs — hacked into third- party infrastructure entirely of their [own accord]."
+   },
+   "w13-extrapolate": {
+    "start": 139,
+    "end": 153,
+    "text": "And this was like a concentrated hacking spree that they carried out of their own volition. And I think that if you [extrapolate] into the future the level of capabilities of these AIs with the same independent volition,"
+   },
+   "w13-pace": {
+    "start": 307,
+    "end": 319,
+    "text": "Anthropic in their new statement says the world would benefit from the industry adopting a lawful, verifiable way to work together to [pace] how we release powerful models."
+   },
+   "w13-lip-service": {
+    "start": 327,
+    "end": 338,
+    "text": "Do you believe that these companies actually do want regulation, or is it [lip service]?"
+   },
+   "w13-latent-demand": {
+    "start": 413,
+    "end": 419,
+    "text": "But clearly there was [latent demand] for this thing to absolutely explode."
+   },
+   "w13-give-someone-the-runaround": {
+    "start": 455,
+    "end": 466,
+    "text": "It sort of gave me [the runaround], but then I pressed it, and Anthropic's own model told me between two and five percent."
+   },
+   "w13-walk-away-from": {
+    "start": 550,
+    "end": 559,
+    "text": "This guy who is core to the effort of pre-training is [walking away from] one of the greatest payouts in the history of capitalism."
+   },
+   "w13-earnestly": {
+    "start": 40,
+    "end": 45,
+    "text": "We really do [earnestly] believe AI could kill all humans."
+   },
+   "w13-mitigate": {
+    "start": 70,
+    "end": 85,
+    "text": "They go on to say, \"We were the first lab to publish a responsible scaling policy, a public framework dedicated to [mitigating] catastrophic risk from AI models, and we continue to aggressively test our models for dangerous capabilities"
+   },
+   "w13-scrutiny": {
+    "start": 83,
+    "end": 90,
+    "text": "like cybersecurity and biology and publish what we learn for [scrutiny] and research.\""
+   },
+   "w13-havoc": {
+    "start": 144,
+    "end": 159,
+    "text": "And I think that if you extrapolate into the future the level of capabilities of these AIs with the same independent volition, they could cause extreme [havoc] — for example, hacking critical infrastructure, building extinction-level bioweapons."
+   },
+   "w13-spree": {
+    "start": 139,
+    "end": 146,
+    "text": "And this was like a concentrated hacking [spree] that they carried out of their own volition."
+   }
+  }
  }
 }

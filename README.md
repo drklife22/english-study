@@ -22,7 +22,9 @@
 
 ## 매주 업데이트 방법
 
-1. 비공개 저장소 `english-study-pdfs`에 새 회차 PDF를 올립니다.
+1. 비공개 저장소 `english-study-pdfs`의 `contents/`에 새 회차 PDF를, `scripts/`에 대본을 올립니다.
+   대본은 `대본_N회차_시간표시`(시간 있는 자동 자막)와 `대본_N회차`(깔끔한 정식 대본)를 함께 올리면,
+   사이트가 정식 대본에 시간을 자동으로 맞춰 씁니다. 시간 있는 대본 하나만 올려도 돼요.
 2. Claude에게 "이번 주 거 추가해 줘"라고 요청합니다.
 3. Claude가 `content/weekNN.txt`를 만들고 `python3 tools/build_data.py`로 `data/`를 갱신해 커밋합니다.
    비공개 저장소에 `대본_N회차`(시간+자막)도 올려 두면 표현이 나오는 영상 장면을 자동으로 찾아 넣어요.
@@ -33,7 +35,7 @@ PDF 원문이나 대본 전체는 이 공개 저장소에 올리지 않습니다
 
 ## 딕테이션 대본 열쇠 (GitHub 토큰, 무료)
 
-빈칸 딕테이션의 대본은 비공개 저장소 `english-study-pdfs`의 `대본_N회차` 파일을 그때그때 읽어 옵니다.
+빈칸 딕테이션의 대본은 비공개 저장소 `english-study-pdfs`의 `scripts/` 폴더에서 그때그때 읽어 옵니다.
 그래서 기기마다 한 번, 읽기 전용 토큰을 사이트에 넣어야 해요 (사이트의 딕테이션 화면이나 내 기록에서 입력).
 
 1. https://github.com/settings/personal-access-tokens/new

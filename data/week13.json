@@ -1,0 +1,469 @@
+{
+ "week": 13,
+ "date": "",
+ "title": "AI 위험을 경고한 전 Anthropic 연구원 — CNN 인터뷰",
+ "subtitle": "Ex-Anthropic insider tells CNN how AI could kill all humans by 2030",
+ "video": "https://www.youtube.com/watch?v=i30jVPqQeOM",
+ "expressions": [
+  {
+   "en": "sound the alarm (about)",
+   "ko": "경종을 울리다, 위험을 공개적으로 경고하다",
+   "note": "화재경보를 울리듯 '이대로면 큰일 난다'고 알리는 것. about / on 둘 다 써요.",
+   "match": [
+    "sound the alarm",
+    "sounded the alarm",
+    "sounding the alarm",
+    "sounds the alarm"
+   ],
+   "examples": [
+    {
+     "en": "Doctors are [sounding the alarm] about kids' screen time.",
+     "ko": "의사들이 아이들의 스크린 타임에 대해 경종을 울리고 있어."
+    },
+    {
+     "en": "She was the first to [sound the alarm] about the leaking roof.",
+     "ko": "지붕이 샌다고 처음 경고한 건 그녀였어."
+    },
+    {
+     "en": "The report [sounded the alarm] on rising rent prices.",
+     "ko": "그 보고서는 오르는 월세에 대해 경고했어."
+    }
+   ],
+   "id": "w13-sound-the-alarm-about",
+   "week": 13
+  },
+  {
+   "en": "on one's way out (the door)",
+   "ko": "떠나는 길에, 나가면서 / 그만두면서",
+   "note": "문자 그대로 '나가는 길에'와 '회사를 떠나면서' 둘 다 가능해요.",
+   "match": [
+    "on my way out",
+    "on your way out",
+    "on his way out",
+    "on her way out",
+    "on their way out",
+    "on our way out",
+    "on the way out",
+    "way out the door"
+   ],
+   "examples": [
+    {
+     "en": "Can you take out the trash [on your way out]?",
+     "ko": "나가는 길에 쓰레기 좀 버려 줄래?"
+    },
+    {
+     "en": "He thanked everyone [on his way out the door].",
+     "ko": "그는 회사를 떠나면서 모두에게 고맙다고 했어."
+    },
+    {
+     "en": "I grabbed a coffee [on my way out].",
+     "ko": "나오는 길에 커피 한 잔 샀어."
+    }
+   ],
+   "id": "w13-on-one-s-way-out-the-door",
+   "week": 13
+  },
+  {
+   "en": "couch (something) in ~",
+   "ko": "(특정 표현으로) 포장하다, 완곡하게 돌려 말하다",
+   "note": "격식체. 보통 수동태 be couched in polite / careful language.",
+   "match": [
+    "couched in",
+    "couch it in",
+    "couch in",
+    "couches",
+    "couching",
+    "couched"
+   ],
+   "examples": [
+    {
+     "en": "His rejection was [couched in] very polite language.",
+     "ko": "그의 거절은 아주 정중한 말로 포장돼 있었어."
+    },
+    {
+     "en": "She [couched] her complaint as a friendly suggestion.",
+     "ko": "그녀는 불만을 친근한 제안처럼 돌려 말했어."
+    },
+    {
+     "en": "Bad news is easier to hear when it's [couched in] kind words.",
+     "ko": "나쁜 소식도 다정한 말로 감싸면 듣기가 더 쉬워."
+    }
+   ],
+   "id": "w13-couch-something-in",
+   "week": 13
+  },
+  {
+   "en": "of one's own accord",
+   "ko": "누가 시키지 않았는데 스스로, 자발적으로",
+   "note": "같은 뜻으로 of one's own volition도 써요 (더 격식).",
+   "match": [
+    "own accord",
+    "own volition"
+   ],
+   "examples": [
+    {
+     "en": "The door opened [of its own accord].",
+     "ko": "문이 저절로 열렸어."
+    },
+    {
+     "en": "Nobody asked him; he cleaned the kitchen [of his own accord].",
+     "ko": "아무도 안 시켰는데 그가 알아서 부엌을 치웠어."
+    },
+    {
+     "en": "She left the job [of her own volition].",
+     "ko": "그녀는 스스로 원해서 그 일을 그만뒀어."
+    }
+   ],
+   "id": "w13-of-one-s-own-accord",
+   "week": 13
+  },
+  {
+   "en": "extrapolate",
+   "ko": "(지금까지의 추세로) 앞일을 추정하다",
+   "note": "extrapolate from ~ (~로부터 추정하다), extrapolate into the future.",
+   "match": [
+    "extrapolate",
+    "extrapolated",
+    "extrapolating",
+    "extrapolates"
+   ],
+   "examples": [
+    {
+     "en": "If we [extrapolate] from this month, we'll save a lot by summer.",
+     "ko": "이번 달 추세로 보면 여름까지 꽤 모을 거야."
+    },
+    {
+     "en": "You can't [extrapolate] much from one bad day.",
+     "ko": "하루 안 좋았던 걸로 많은 걸 추정할 순 없어."
+    },
+    {
+     "en": "The scientists [extrapolated] the data to predict next year's weather.",
+     "ko": "과학자들은 그 데이터로 내년 날씨를 추정했어."
+    }
+   ],
+   "id": "w13-extrapolate",
+   "week": 13
+  },
+  {
+   "en": "pace",
+   "ko": "(동사) 속도를 조절하다",
+   "note": "명사 '속도'가 동사로. Pace yourself! = 무리하지 말고 페이스 조절해!",
+   "match": [
+    "pace yourself",
+    "pace myself",
+    "pace",
+    "paced",
+    "pacing",
+    "paces"
+   ],
+   "examples": [
+    {
+     "en": "It's a long hike, so [pace yourself].",
+     "ko": "긴 산행이니까 페이스 조절해."
+    },
+    {
+     "en": "We need to [pace] the project so nobody burns out.",
+     "ko": "아무도 지치지 않게 프로젝트 속도를 조절해야 해."
+    },
+    {
+     "en": "I [paced] my studying over three weeks.",
+     "ko": "3주에 걸쳐 공부 속도를 나눠서 했어."
+    }
+   ],
+   "id": "w13-pace",
+   "week": 13
+  },
+  {
+   "en": "lip service",
+   "ko": "말뿐인 지지, 입에 발린 소리",
+   "note": "pay lip service to ~ = ~를 말로만 지지하다.",
+   "match": [
+    "lip service"
+   ],
+   "examples": [
+    {
+     "en": "They talk about work-life balance, but it's just [lip service].",
+     "ko": "워라밸 얘기는 하는데 그냥 말뿐이야."
+    },
+    {
+     "en": "Don't just pay [lip service] to your health; actually go see a doctor.",
+     "ko": "건강 챙긴다고 말로만 하지 말고 진짜 병원에 가 봐."
+    },
+    {
+     "en": "His promise was more than [lip service]; he really did it.",
+     "ko": "그의 약속은 빈말이 아니었어. 진짜로 해냈거든."
+    }
+   ],
+   "id": "w13-lip-service",
+   "week": 13
+  },
+  {
+   "en": "latent demand",
+   "ko": "잠재 수요",
+   "note": "아직 드러나지 않았지만 기회만 생기면 폭발할 수요.",
+   "match": [
+    "latent demand",
+    "latent"
+   ],
+   "examples": [
+    {
+     "en": "There was huge [latent demand] for late-night delivery.",
+     "ko": "심야 배달에 대한 잠재 수요가 엄청났어."
+    },
+    {
+     "en": "The new bus line revealed [latent demand] in the area.",
+     "ko": "새 버스 노선 덕분에 그 지역의 잠재 수요가 드러났어."
+    },
+    {
+     "en": "Cheaper tickets can unlock [latent demand].",
+     "ko": "표값을 낮추면 잠재 수요를 끌어낼 수 있어."
+    }
+   ],
+   "id": "w13-latent-demand",
+   "week": 13
+  },
+  {
+   "en": "give someone the runaround",
+   "ko": "핑계 대며 이리저리 피하다, 똑바로 답하지 않다",
+   "note": "get the runaround = 이리저리 뺑뺑이 돌다.",
+   "match": [
+    "runaround",
+    "run-around"
+   ],
+   "examples": [
+    {
+     "en": "The customer service kept [giving me the runaround].",
+     "ko": "고객센터가 계속 이리저리 말을 돌렸어."
+    },
+    {
+     "en": "Stop giving me [the runaround] and tell me the truth.",
+     "ko": "말 돌리지 말고 사실대로 말해."
+    },
+    {
+     "en": "I got [the runaround] when I asked for a refund.",
+     "ko": "환불을 요청했더니 이리저리 뺑뺑이만 돌았어."
+    }
+   ],
+   "id": "w13-give-someone-the-runaround",
+   "week": 13
+  },
+  {
+   "en": "walk away from",
+   "ko": "(좋은 조건·돈·관계를) 포기하고 떠나다",
+   "note": "미련 없이 등을 돌리는 느낌.",
+   "match": [
+    "walk away from",
+    "walked away from",
+    "walking away from",
+    "walks away from",
+    "walk away",
+    "walked away"
+   ],
+   "examples": [
+    {
+     "en": "She [walked away from] a high-paying job to travel the world.",
+     "ko": "그녀는 연봉 높은 직장을 포기하고 세계 여행을 떠났어."
+    },
+    {
+     "en": "If the price is too high, just [walk away].",
+     "ko": "가격이 너무 비싸면 그냥 포기하고 나와."
+    },
+    {
+     "en": "It's hard to [walk away from] a friendship of ten years.",
+     "ko": "10년 된 우정을 끊고 떠나기는 어려워."
+    }
+   ],
+   "id": "w13-walk-away-from",
+   "week": 13
+  },
+  {
+   "en": "earnestly",
+   "ko": "진지하게, 진심으로",
+   "note": "장난이 아니라 정말 진심이라는 뜻. 형용사는 earnest.",
+   "match": [
+    "earnestly",
+    "earnest"
+   ],
+   "examples": [
+    {
+     "en": "I [earnestly] believe you'll do great.",
+     "ko": "난 진심으로 네가 잘할 거라고 믿어."
+    },
+    {
+     "en": "He apologized [earnestly] for being late.",
+     "ko": "그는 늦은 것에 대해 진심으로 사과했어."
+    },
+    {
+     "en": "The kids listened [earnestly] to the story.",
+     "ko": "아이들은 그 이야기를 진지하게 들었어."
+    }
+   ],
+   "id": "w13-earnestly",
+   "week": 13
+  },
+  {
+   "en": "mitigate",
+   "ko": "(피해·위험을) 완화하다, 줄이다",
+   "note": "reduce보다 격식 있는 말. 업무·뉴스에서 자주 나와요.",
+   "match": [
+    "mitigate",
+    "mitigated",
+    "mitigating",
+    "mitigates",
+    "mitigation"
+   ],
+   "examples": [
+    {
+     "en": "Wearing a mask can [mitigate] the risk of catching a cold.",
+     "ko": "마스크를 쓰면 감기 걸릴 위험을 줄일 수 있어."
+    },
+    {
+     "en": "We backed up the files to [mitigate] any data loss.",
+     "ko": "데이터가 날아가는 걸 막으려고 파일을 백업했어."
+    },
+    {
+     "en": "Planting trees helps [mitigate] the summer heat.",
+     "ko": "나무를 심으면 여름 더위를 누그러뜨리는 데 도움이 돼."
+    }
+   ],
+   "id": "w13-mitigate",
+   "week": 13
+  },
+  {
+   "en": "scrutiny",
+   "ko": "면밀한 검토, 감시",
+   "note": "under scrutiny = 감시를 받는, hold up to scrutiny = 꼼꼼히 따져 봐도 문제없다.",
+   "match": [
+    "scrutiny"
+   ],
+   "examples": [
+    {
+     "en": "The new policy is under close [scrutiny].",
+     "ko": "새 정책은 면밀한 검토를 받고 있어."
+    },
+    {
+     "en": "His excuse didn't hold up to [scrutiny].",
+     "ko": "그의 변명은 따져 보니 앞뒤가 안 맞았어."
+    },
+    {
+     "en": "Celebrities live under constant [scrutiny].",
+     "ko": "연예인들은 늘 감시받으며 살아."
+    }
+   ],
+   "id": "w13-scrutiny",
+   "week": 13
+  },
+  {
+   "en": "havoc",
+   "ko": "대혼란, 큰 피해",
+   "note": "cause havoc / wreak havoc (on ~) 형태로 써요.",
+   "match": [
+    "havoc"
+   ],
+   "examples": [
+    {
+     "en": "The snowstorm caused [havoc] on the highways.",
+     "ko": "눈보라 때문에 고속도로가 대혼란이었어."
+    },
+    {
+     "en": "My cat wreaked [havoc] in the living room.",
+     "ko": "우리 고양이가 거실을 난장판으로 만들었어."
+    },
+    {
+     "en": "One small bug can cause [havoc] in the app.",
+     "ko": "작은 버그 하나가 앱에 큰 혼란을 일으킬 수 있어."
+    }
+   ],
+   "id": "w13-havoc",
+   "week": 13
+  },
+  {
+   "en": "spree",
+   "ko": "(특정 행동을) 한꺼번에 몰아서 하기",
+   "note": "shopping spree, eating spree, hiring spree. go on a ~ spree.",
+   "match": [
+    "spree",
+    "sprees"
+   ],
+   "examples": [
+    {
+     "en": "I went on a shopping [spree] after getting my bonus.",
+     "ko": "보너스 받고 쇼핑을 몰아서 했어."
+    },
+    {
+     "en": "We had a Netflix [spree] all weekend.",
+     "ko": "우리는 주말 내내 넷플릭스를 몰아 봤어."
+    },
+    {
+     "en": "The startup went on a hiring [spree] last year.",
+     "ko": "그 스타트업은 작년에 채용을 대거 했어."
+    }
+   ],
+   "id": "w13-spree",
+   "week": 13
+  }
+ ],
+ "roleplays": [
+  {
+   "situation": "친구가 회사를 그만둔 동료 이야기를 물어봐요.",
+   "line": "Wait, Minsu quit? Did he say anything before he left?",
+   "use": [
+    "w13-on-one-s-way-out-the-door",
+    "w13-of-one-s-own-accord",
+    "w13-walk-away-from"
+   ],
+   "sample": "He left of his own accord. On his way out the door, he said he was walking away from the stress, not the people."
+  },
+  {
+   "situation": "동료가 고객센터와 통화했던 일을 물어봐요.",
+   "line": "Did you ever get your refund from the airline?",
+   "use": [
+    "w13-give-someone-the-runaround",
+    "w13-lip-service"
+   ],
+   "sample": "Not yet. They keep giving me the runaround. They say they care about customers, but it's just lip service."
+  },
+  {
+   "situation": "친구가 연말 계획을 물어봐요. 무리하지 않으려고 해요.",
+   "line": "You have so many year-end parties. How are you going to survive?",
+   "use": [
+    "w13-pace",
+    "w13-spree",
+    "w13-mitigate"
+   ],
+   "sample": "I'm going to pace myself this year. No eating spree! I'll drink lots of water to mitigate the damage."
+  },
+  {
+   "situation": "스터디에서 AI에 대한 생각을 물어봐요.",
+   "line": "How do you think AI will change your job in the next five years?",
+   "use": [
+    "w13-extrapolate",
+    "w13-earnestly",
+    "w13-scrutiny"
+   ],
+   "sample": "If I extrapolate from the last two years, it'll change a lot. I earnestly hope new AI tools get careful scrutiny before they're used everywhere."
+  }
+ ],
+ "paragraphs": [
+  {
+   "topic": "말로만 하는 약속 vs 진짜 행동",
+   "use": [
+    "w13-lip-service",
+    "w13-earnestly",
+    "w13-walk-away-from",
+    "w13-sound-the-alarm-about"
+   ],
+   "text": "A lot of companies pay lip service to work-life balance. But my friend earnestly believed in it, so she walked away from a job that never let her rest. Now she sounds the alarm about burnout to anyone who will listen."
+  },
+  {
+   "topic": "예상 밖으로 대박 난 일",
+   "use": [
+    "w13-latent-demand",
+    "w13-havoc",
+    "w13-spree",
+    "w13-extrapolate"
+   ],
+   "text": "Our neighborhood bakery started selling late-night bread, and there was huge latent demand. On the first night, the long line caused havoc on the street. People went on a buying spree. If you extrapolate from that, the owner will be rich soon!"
+  }
+ ]
+}
